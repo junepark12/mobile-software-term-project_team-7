@@ -26,7 +26,6 @@ import com.example.termproject.ui.theme.CarbohydrateColor
 import com.example.termproject.ui.theme.FatColor
 import com.example.termproject.ui.theme.PrimaryGreen
 import com.example.termproject.ui.theme.ProteinColor
-import com.example.termproject.ui.theme.TextPrimary
 import com.example.termproject.ui.theme.TextSecondary
 
 /**

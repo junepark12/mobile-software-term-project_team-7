@@ -24,7 +24,7 @@ data class AnalysisUiState(
  * AnalysisScreen ViewModel
  */
 class AnalysisViewModel(
-    private val mealRepository: MealRepository
+    mealRepository: MealRepository
 ) : ViewModel() {
 
     val uiState: StateFlow<AnalysisUiState> = mealRepository.getAllMeals()

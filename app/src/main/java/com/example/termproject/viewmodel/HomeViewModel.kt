@@ -32,7 +32,7 @@ data class HomeUiState(
  * HomeScreen ViewModel
  */
 class HomeViewModel(
-    private val mealRepository: MealRepository
+    mealRepository: MealRepository
 ) : ViewModel() {
 
     private val todayLocalDate: LocalDate = LocalDate.now()

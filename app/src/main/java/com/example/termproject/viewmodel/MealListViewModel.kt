@@ -24,7 +24,7 @@ data class MealListUiState(
  * MealListScreen ViewModel
  */
 class MealListViewModel(
-    private val mealRepository: MealRepository
+    mealRepository: MealRepository
 ) : ViewModel() {
 
     val uiState: StateFlow<MealListUiState> = mealRepository.getAllMeals()

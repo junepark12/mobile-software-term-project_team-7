@@ -22,7 +22,6 @@ import com.example.termproject.ui.theme.FatColor
 import com.example.termproject.ui.theme.PrimaryGreen
 import com.example.termproject.ui.theme.ProteinColor
 import com.example.termproject.ui.theme.TextPrimary
-import com.example.termproject.ui.theme.TextSecondary
 
 /**
  * 식사 상세 화면에서 개별 음식/반찬 항목 영양소 분해 카드 컴포넌트
