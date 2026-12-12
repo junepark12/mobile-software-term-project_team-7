@@ -15,7 +15,7 @@
 | 팀원 | 박준서 · 박지환 |
 | 플랫폼 | Android |
 | 저장소 | https://github.com/junepark12/mobile-software-term-project_team-6 |
-| 시연 영상 | 업로드 후 YouTube 링크 추가 예정 |
+| 시연 영상 | https://www.youtube.com/watch?v=pBGyfZEvTa0 |
 
 ## 2. 주요 기능
 
@@ -255,8 +255,8 @@ UI 테스트 3개는 화면 요소와 목록 상태 표시를 검증합니다. �
 
 | 구분 | 경로 | 리포트 생성일 |
 |---|---|---|
-| 단위 테스트 | `app/build/reports/tests/testDebugUnitTest/index.html` | 2026-11-11 |
-| 기기 테스트 | `app/build/reports/androidTests/connected/debug/index.html` | 2026-11-17 |
+| 단위 테스트 | `app/build/reports/tests/testDebugUnitTest/index.html` | 2026-12-12 |
+| 기기 테스트 | `app/build/reports/androidTests/connected/debug/index.html` | 2026-12-12 |
 
 ### 9.6. 실행 환경 문제 및 대응
 
@@ -267,17 +267,12 @@ UI 테스트 3개는 화면 요소와 목록 상태 표시를 검증합니다. �
 | `Failed to install split APK(s)` | 부팅 및 설치 서비스 상태 점검 |
 | `Can't find service: package/activity` | 기존 환경 오류 확인 후 Pixel 9에서 테스트 완료 |
 
-## 10. 시연 영상 및 최종 제출
-
-제출 마감은 **2026년 12월 15일(화)**이며, 최종 데모는 시연 영상으로 대체합니다.
 
 | 제출물 | 링크 또는 상태 |
 |---|---|
 | GitHub | https://github.com/junepark12/mobile-software-term-project_team-6 |
 | README | 본 문서 |
-| YouTube | 촬영 및 업로드 후 링크 추가 예정 |
-
-영상에는 음식 입력·사진 등록·영양 계산, 목록·상세 조회, 날짜별 요약, 최근 30일 분석, 데이터 출처 화면과 단위·UI 테스트 결과를 포함합니다.
+| YouTube | https://www.youtube.com/watch?v=pBGyfZEvTa0 |
 
 ### 과제 제출 기준
 
