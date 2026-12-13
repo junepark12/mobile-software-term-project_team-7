@@ -14,8 +14,8 @@
 | 프로젝트 | 학생 식당 개인 사용 관리 앱 |
 | 팀원 | 박준서 · 박지환 |
 | 플랫폼 | Android |
-| 저장소 | https://github.com/junepark12/mobile-software-term-project_team-6 |
-| 시연 영상 | https://www.youtube.com/watch?v=pBGyfZEvTa0 |
+| 저장소 | https://github.com/junepark12/mobile-software-term-project_team-7 |
+| 시연 영상 | https://www.youtube.com/watch?v=CudYHMa6J7I |
 
 ## 2. 주요 기능
 
@@ -70,8 +70,8 @@
 Windows PowerShell에서 다음 명령을 실행합니다.
 
 ~~~powershell
-git clone https://github.com/junepark12/mobile-software-term-project_team-6.git
-cd mobile-software-term-project_team-6
+git clone https://github.com/junepark12/mobile-software-term-project_team-7.git
+cd mobile-software-term-project_team-7
 ~~~
 
 Git을 사용하지 않는 경우 GitHub의 **Code → Download ZIP**으로 내려받아 압축을 해제합니다.
@@ -283,8 +283,8 @@ UI 테스트 3개는 화면 요소와 목록 상태 표시를 검증합니다.
 
 | 구분 | 경로 | 리포트 생성일 |
 |---|---|---|
-| 단위 테스트 | `app/build/reports/tests/testDebugUnitTest/index.html` | 2026-12-12 |
-| 기기 테스트 | `app/build/reports/androidTests/connected/debug/index.html` | 2026-12-12 |
+| 단위 테스트 | `app/build/reports/tests/testDebugUnitTest/index.html` | 2026-12-13 |
+| 기기 테스트 | `app/build/reports/androidTests/connected/debug/index.html` | 2026-12-13 |
 
 ### 9.6. 실행 환경 문제 및 대응
 
@@ -299,9 +299,9 @@ UI 테스트 3개는 화면 요소와 목록 상태 표시를 검증합니다.
 
 | 제출물 | 링크 또는 상태 |
 |---|---|
-| GitHub | https://github.com/junepark12/mobile-software-term-project_team-6 |
+| GitHub | https://github.com/junepark12/mobile-software-term-project_team-7 |
 | README | 본 문서 |
-| YouTube | https://www.youtube.com/watch?v=pBGyfZEvTa0 |
+| YouTube | https://www.youtube.com/watch?v=CudYHMa6J7I |
 
 ### 과제 제출 기준
 
