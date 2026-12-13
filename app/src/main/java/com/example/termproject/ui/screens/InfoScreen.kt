@@ -71,7 +71,7 @@ fun InfoScreen() {
                         )
                         Spacer(modifier = Modifier.height(10.dp))
                         Text(
-                            text = "본 앱에서 제공하는 약 100여 개의 음식 영양성분 정보는 대한민국 공공데이터포털(data.go.kr) 및 식품의약품안전처의 오픈 API 데이터를 정제하여 활용하였습니다.",
+                            text = "본 앱은 식품의약품안전처에서 제공하는 음식 영양성분 공공데이터를 기반으로 대표 음식 100개의 영양정보를 구성하였습니다.",
                             fontSize = 14.sp,
                             color = TextPrimary,
                             lineHeight = 20.sp
@@ -85,7 +85,7 @@ fun InfoScreen() {
                         Spacer(modifier = Modifier.height(6.dp))
                         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                             Text(text = "데이터베이스명", fontSize = 13.sp, fontWeight = FontWeight.Bold, color = TextPrimary)
-                            Text(text = "식품 영양성분 DB (I2790 / C003)", fontSize = 13.sp, color = TextSecondary)
+                            Text(text = "식품의약품안전처 음식 DB", fontSize = 13.sp, color = TextSecondary)
                         }
                         Spacer(modifier = Modifier.height(6.dp))
                         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
